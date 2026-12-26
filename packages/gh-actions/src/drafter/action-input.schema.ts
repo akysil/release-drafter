@@ -15,6 +15,8 @@ export const actionInputSchema = type({
   'tag?': 'string',
   'version?': 'string',
   publish: actionBooleanSchema.default(false),
+  /** Newline-separated glob patterns of files to upload as release assets. */
+  'files?': 'string',
   'dry-run?': actionBooleanSchema,
   'latest?': actionLatestSchema,
   'prerelease?': actionBooleanSchema,
